@@ -24,4 +24,4 @@ Search Phone Number Information Player FiveM For Police (QBCORE) (LB-PHONE)
 - [lb-phone](https://store.lbscripts.com/package/5356987)
 
 # Github Star History
-[![Star History Chart](https://api.star-history.com/svg?repos=naufalmulyarizki/naufal-topmoney&type=Date)](https://star-history.com/#naufalmulyarizki/naufal-topmoney&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=naufalmulyarizki/naufal-searchnumberphone&type=Date)](https://star-history.com/#naufalmulyarizki/naufal-searchnumberphone&Date)
